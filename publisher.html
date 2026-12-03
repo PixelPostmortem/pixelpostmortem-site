@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publisher app | Pixel Postmortem</title>
+<meta name="description" content="Pixel Postmortem Publisher, the tool that publishes the channel&#x27;s videos to its own accounts.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40"><span>Pixel Postmortem</span></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="stories.html">Stories</a><a href="simulations.html">Simulations</a><a href="about.html">About</a><a href="publisher.html" aria-current="page">Publisher app</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+</header>
+<main id="main">
+<section class="page-head">
+  <h1>Pixel Postmortem Publisher</h1>
+  <p class="lead">The software that renders Pixel Postmortem videos and publishes them to the channel's own accounts
+  through official platform APIs.</p>
+</section>
+<div class="prose">
+  <h2>What it does</h2>
+  <ol>
+    <li><strong>Produce.</strong> A fact-checked script becomes a vertical 1080&times;1920 video with narration,
+    subtitles and archive images, rendered on our own server.</li>
+    <li><strong>Review.</strong> The operator watches the finished video and approves it.</li>
+    <li><strong>Publish.</strong> The approved video is published to the channel's accounts (YouTube, Facebook, X,
+    and TikTok) using each platform's official API, or uploaded by hand where no API access is granted.</li>
+  </ol>
+
+  <h2>TikTok integration</h2>
+  <p>The app uses <strong>Login Kit</strong> and the <strong>Content Posting API</strong> with the
+  <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code> scopes, only for the
+  channel's own TikTok account (@pixelpostmortem):</p>
+  <ul>
+    <li>The account owner signs in with TikTok and authorizes the app (OAuth 2.0 with PKCE).</li>
+    <li>Before each post, the app queries the latest creator info and shows a confirmation screen with the creator's
+    nickname, the caption, the AI-generated content label, a privacy level chosen manually among the options
+    returned by TikTok (no default), the comment, duet and stitch settings (off by default), the commercial
+    content disclosure and the Music Usage Confirmation consent.</li>
+    <li>Nothing is uploaded until the operator explicitly confirms. Videos can also be sent to the TikTok inbox as
+    drafts, to be finished and posted from the TikTok app.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Pixel Postmortem Publisher is operated by the Pixel Postmortem team for the Pixel Postmortem accounts. It has
+  no public sign-up and does not access any other user's data. See the <a href="terms.html">Terms of Service</a>
+  and the <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div>
+    <p class="foot-brand">Pixel Postmortem</p>
+    <p>Short videos about the games and consoles that didn't make it, and physics simulations set to public-domain music.</p>
+  </div>
+  <div>
+    <p class="foot-title">Watch</p>
+    <ul><li><a href="https://www.youtube.com/@pixelpostmortemsims">YouTube</a></li><li><a href="https://www.tiktok.com/@pixelpostmortem">TikTok</a></li><li><a href="https://www.facebook.com/people/Pixel-Postmortem/61596398863275/">Facebook</a></li><li><a href="https://x.com/pixelpostmort">X</a></li></ul>
+  </div>
+  <div>
+    <p class="foot-title">Site</p>
+    <ul><li><a href="about.html">About</a></li><li><a href="publisher.html">Publisher app</a></li>
+    <li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
+  </div>
+  <p class="copy">&copy; 2026 Pixel Postmortem. Updated December 3, 2026.</p>
+</footer>
+</body>
+</html>

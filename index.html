@@ -3,61 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pixel Postmortem Publisher</title>
-<meta name="description" content="Pixel Postmortem Publisher is the publishing tool behind the Pixel Postmortem video-game history channel.">
+<title>Pixel Postmortem</title>
+<meta name="description" content="Pixel Postmortem: one-minute videos about failed consoles, cancelled games and the decisions behind them, plus physics simulations set to public-domain music.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <img src="icon.png" alt="Pixel Postmortem logo">
-  <a class="brand" href="./">Pixel Postmortem Publisher</a>
-  <nav><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40"><span>Pixel Postmortem</span></a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="stories.html">Stories</a><a href="simulations.html">Simulations</a><a href="about.html">About</a><a href="publisher.html">Publisher app</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
 </header>
-<main>
-  <h1>The publishing tool of the Pixel Postmortem channel</h1>
-  <p class="lead">Pixel Postmortem is a short-form video channel about video-game history: failed consoles,
-  cancelled games and the stories behind them. Pixel Postmortem Publisher is the tool its operator uses to
-  render those videos and publish them to the channel's own accounts through official platform APIs.</p>
-
-  <h2>What the app does</h2>
-  <div class="card">
-    <ol>
-      <li><strong>Produce</strong> &mdash; a fact-checked script is turned into a vertical 1080&times;1920 video
-      (narration, subtitles, archive images) on the operator's own server.</li>
-      <li><strong>Review</strong> &mdash; the operator watches the rendered master and approves it.</li>
-      <li><strong>Publish</strong> &mdash; the operator publishes the approved video to the channel's accounts
-      (TikTok, YouTube) using the platforms' official APIs.</li>
-    </ol>
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Every console that failed left a paper trail. We read it.</h1>
+    <p class="lead">Pixel Postmortem makes one-minute videos about the games, consoles and decisions that went wrong,
+    from the Virtual Boy to Google Stadia, and physics simulations you can't stop watching.</p>
+    <p class="hero-links"><a class="btn" href="stories.html">Read the case files</a><a class="btn btn-quiet" href="simulations.html">See the simulations</a></p>
   </div>
+  <div class="hero-strip" aria-hidden="true"><a href="https://www.facebook.com/reel/1928968508523243/" class="strip-0"><img src="img/v/job22.jpg" alt="" width="360" height="640"></a><a href="https://www.facebook.com/reel/1187174577588366/" class="strip-1"><img src="img/v/job34.jpg" alt="" width="360" height="640"></a><a href="https://www.facebook.com/reel/2575013129576067/" class="strip-2"><img src="img/v/job25.jpg" alt="" width="360" height="640"></a></div>
+</section>
 
-  <h2>TikTok integration</h2>
-  <p>The app uses <strong>Login Kit</strong> and the <strong>Content Posting API</strong> with the
-  <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code> scopes, only for the
-  channel's own TikTok account (@pixelpostmortem):</p>
-  <ul>
-    <li>The account owner signs in with TikTok and authorizes the app (OAuth 2.0 with PKCE).</li>
-    <li>Before each post, the app queries the latest creator info and shows a confirmation screen with the
-    creator's nickname, the caption, the AI-generated content label, a privacy level chosen manually among
-    the options returned by TikTok (no default), the comment / duet / stitch settings (off by default), the
-    commercial content disclosure and the Music Usage Confirmation consent.</li>
-    <li>Nothing is uploaded until the operator explicitly confirms. Videos can also be sent to the TikTok
-    inbox as drafts, to be finished and posted from the TikTok app.</li>
-    <li>Videos are labeled as AI-generated content when synthetic narration or images are used.</li>
-  </ul>
+<section class="block">
+  <div class="block-head"><h2>Latest case files</h2><a href="stories.html">All 18 stories</a></div>
+  <div class="cases"><article class="case">
+  <a class="case-thumb" href="https://www.facebook.com/reel/1928968508523243/"><img src="img/v/job22.jpg" alt="Opening frame of the The memo that created Activision video" loading="lazy" width="360" height="640"><span class="dur">1:08</span></a>
+  <div class="case-body">
+    <p class="case-meta"><span class="case-subject">The memo that created Activision</span> <span class="case-period">1979</span></p>
+    <h3><a href="https://www.facebook.com/reel/1928968508523243/">1979: four Atari programmers read a sales memo and walked out.</a></h3>
+    <p class="stamp">Cause of death: no credit, no royalties</p>
+    <p>Four Atari programmers learned their games made up about 60% of cartridge sales. They asked for credit and royalties, left, and founded Activision on October 1, 1979.</p>
+    <p class="watch"><a href="https://www.facebook.com/reel/1928968508523243/">Watch on Facebook</a> <span>Posted December 2, 2026</span></p>
+  </div>
+</article><article class="case">
+  <a class="case-thumb" href="https://www.facebook.com/reel/1187174577588366/"><img src="img/v/job34.jpg" alt="Opening frame of the Duke Nukem Forever video" loading="lazy" width="360" height="640"><span class="dur">1:11</span></a>
+  <div class="case-body">
+    <p class="case-meta"><span class="case-subject">Duke Nukem Forever</span> <span class="case-period">1997–2011</span></p>
+    <h3><a href="https://www.facebook.com/reel/1187174577588366/">What did fourteen years of work buy Duke Nukem Forever?</a></h3>
+    <p class="stamp">Cause of death: development hell</p>
+    <p>Announced in April 1997, released in June 2011 to a 54 on Metacritic. Engine switches, a slogan instead of a release date, and a team laid off in 2009.</p>
+    <p class="watch"><a href="https://www.facebook.com/reel/1187174577588366/">Watch on Facebook</a> <span>Posted December 1, 2026</span></p>
+  </div>
+</article><article class="case">
+  <a class="case-thumb" href="https://www.facebook.com/reel/2575013129576067/"><img src="img/v/job25.jpg" alt="Opening frame of the PlayStation 3 at $599 video" loading="lazy" width="360" height="640"><span class="dur">1:15</span></a>
+  <div class="case-body">
+    <p class="case-meta"><span class="case-subject">PlayStation 3 at $599</span> <span class="case-period">2006</span></p>
+    <h3><a href="https://www.facebook.com/reel/2575013129576067/">When Sony asked $599 for a PlayStation</a></h3>
+    <p class="stamp">Cause of death: launch price</p>
+    <p>Sony priced the PS3 at $599 against a $299 Xbox 360 and a $249 Wii, and lost money on every console. Years of price cuts later, it finished ahead of the Xbox 360 by most counts.</p>
+    <p class="watch"><a href="https://www.facebook.com/reel/2575013129576067/">Watch on Facebook</a> <span>Posted November 30, 2026</span></p>
+  </div>
+</article><article class="case">
+  <a class="case-thumb" href="https://www.facebook.com/reel/1146771884778146/"><img src="img/v/job21.jpg" alt="Opening frame of the Wii U video" loading="lazy" width="360" height="640"><span class="dur">1:14</span></a>
+  <div class="case-body">
+    <p class="case-meta"><span class="case-subject">Wii U</span> <span class="case-period">2012</span></p>
+    <h3><a href="https://www.facebook.com/reel/1146771884778146/">The Wii sold over a hundred million. The Wii U sold under fourteen.</a></h3>
+    <p class="stamp">Cause of death: confusing name</p>
+    <p>Over 100 million Wiis, under 14 million Wii Us. In 2013 Nintendo&#x27;s president admitted some buyers thought it was just a Wii with a new controller.</p>
+    <p class="watch"><a href="https://www.facebook.com/reel/1146771884778146/">Watch on Facebook</a> <span>Posted November 29, 2026</span></p>
+  </div>
+</article></div>
+</section>
 
-  <h2>Who can use it</h2>
-  <p>Pixel Postmortem Publisher is operated by the Pixel Postmortem team for the Pixel Postmortem channel.
-  It is not offered to the public, has no sign-up, and does not access any other TikTok user's data.</p>
+<section class="block">
+  <div class="block-head"><h2>Latest simulations</h2><a href="simulations.html">All 30 simulations</a></div>
+  <ul class="sims"><li class="sim">
+  <a href="https://youtube.com/shorts/uxTNenQvKqg"><img src="img/v/job81.jpg" alt="Frame from the jailbreak simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Jailbreak</span><span class="sim-title">Ball jailbreak: The prison can&#x27;t hold them</span></a>
+  <span class="sim-music">In the Hall of the Mountain King (Grieg)</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/LY6FwRv1CoU"><img src="img/v/job84.jpg" alt="Frame from the marble race simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Marble race</span><span class="sim-title">Marble race #7: last marble out every round</span></a>
+  <span class="sim-music">Canon in D (Pachelbel)</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/yshVfvhDFZY"><img src="img/v/job77.jpg" alt="Frame from the pendulum wave simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Pendulum wave</span><span class="sim-title">Pendulum wave: 15 pendulums, one pattern</span></a>
+  <span class="sim-music">Rondo alla Turca (Mozart)</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/9_9S1BUv5SM"><img src="img/v/job80.jpg" alt="Frame from the marble race simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Marble race</span><span class="sim-title">Marble race #6: 6 marbles, 1 winner</span></a>
+  <span class="sim-music">Twinkle Twinkle Little Star</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/ayWW-Nun8AY"><img src="img/v/job73.jpg" alt="Frame from the maze simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Maze</span><span class="sim-title">Maze solving ball: No map. just trial and error</span></a>
+  <span class="sim-music">Twinkle Twinkle Little Star</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/C1uSicfmpKw"><img src="img/v/job76.jpg" alt="Frame from the marble race simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Marble race</span><span class="sim-title">Marble race #5: last marble out every round</span></a>
+  <span class="sim-music">Eine kleine Nachtmusik (Mozart)</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/f5cohK5M_ck"><img src="img/v/job69.jpg" alt="Frame from the plinko simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Plinko</span><span class="sim-title">Plinko: Where will 500 balls land?</span></a>
+  <span class="sim-music">La Cucaracha (traditional)</span>
+</li><li class="sim">
+  <a href="https://youtube.com/shorts/3s3L3SFs8eY"><img src="img/v/job72.jpg" alt="Frame from the marble race simulation" loading="lazy" width="360" height="640">
+  <span class="sim-kind">Marble race</span><span class="sim-title">Marble race #4: 6 marbles, 1 winner</span></a>
+  <span class="sim-music">La Cucaracha (traditional)</span>
+</li></ul>
+</section>
 
-  <h2>Contact</h2>
-  <p>Questions about this app: contact us via the Pixel Postmortem channel on
-  <a href="https://www.tiktok.com/@pixelpostmortem">TikTok</a> or
-  <a href="https://www.youtube.com/@pixelpostmortemhq">YouTube</a>.</p>
+<section class="block where">
+  <h2>Where to watch</h2>
+  <p>New videos go out every day. Stories run about a minute; simulations 40 to 60 seconds.</p>
+  <ul class="accounts"><li><a href="https://www.youtube.com/@pixelpostmortemsims"><span class="acc-name">YouTube</span><span class="acc-handle">@pixelpostmortemsims</span></a></li><li><a href="https://www.tiktok.com/@pixelpostmortem"><span class="acc-name">TikTok</span><span class="acc-handle">@pixelpostmortem</span></a></li><li><a href="https://www.facebook.com/people/Pixel-Postmortem/61596398863275/"><span class="acc-name">Facebook</span><span class="acc-handle">Pixel Postmortem</span></a></li><li><a href="https://x.com/pixelpostmort"><span class="acc-name">X</span><span class="acc-handle">@pixelpostmort</span></a></li></ul>
+</section>
+
 </main>
-<footer>
-  <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a>
-  <span>&copy; 2026 Pixel Postmortem</span>
+<footer class="site-foot">
+  <div>
+    <p class="foot-brand">Pixel Postmortem</p>
+    <p>Short videos about the games and consoles that didn't make it, and physics simulations set to public-domain music.</p>
+  </div>
+  <div>
+    <p class="foot-title">Watch</p>
+    <ul><li><a href="https://www.youtube.com/@pixelpostmortemsims">YouTube</a></li><li><a href="https://www.tiktok.com/@pixelpostmortem">TikTok</a></li><li><a href="https://www.facebook.com/people/Pixel-Postmortem/61596398863275/">Facebook</a></li><li><a href="https://x.com/pixelpostmort">X</a></li></ul>
+  </div>
+  <div>
+    <p class="foot-title">Site</p>
+    <ul><li><a href="about.html">About</a></li><li><a href="publisher.html">Publisher app</a></li>
+    <li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
+  </div>
+  <p class="copy">&copy; 2026 Pixel Postmortem. Updated December 3, 2026.</p>
 </footer>
 </body>
 </html>
